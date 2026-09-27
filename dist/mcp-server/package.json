@@ -1,0 +1,11 @@
+{
+  "name": "hive-mcp-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0"
+  }
+}
